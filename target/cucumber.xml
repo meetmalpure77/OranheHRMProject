@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="90.286" tests="6" skipped="0" failures="0" errors="0">
+<testcase classname="OrangeHRM Login Functionality" name="Login attempts using Excel data - Example #1.1" time="13.147">
+<system-out><![CDATA[
+Given the user launches the Chrome browser..................................passed
+And navigates to the OrangeHRM login page...................................passed
+When the user enters credentials from Excel row 1...........................passed
+And clicks the login button.................................................passed
+Then error message should be shown..........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="OrangeHRM Login Functionality" name="Login attempts using Excel data - Example #1.2" time="11.128">
+<system-out><![CDATA[
+Given the user launches the Chrome browser..................................passed
+And navigates to the OrangeHRM login page...................................passed
+When the user enters credentials from Excel row 2...........................passed
+And clicks the login button.................................................passed
+Then the user should be redirected to the OrangeHRM dashboard...............passed
+]]></system-out>
+</testcase>
+<testcase classname="OrangeHRM Login Functionality" name="Search for users in Admin module using Excel data - Example #1.1" time="18.197">
+<system-out><![CDATA[
+Given the user is logged into OrangeHRM and on the dashboard................passed
+When the user navigates to the Admin module.................................passed
+And enters Admin search details from Excel row 1 in "Admin_data"............passed
+And clicks the Search button................................................passed
+Then matching user records should be displayed based on the criteria........passed
+]]></system-out>
+</testcase>
+<testcase classname="OrangeHRM Login Functionality" name="Search for users in Admin module using Excel data - Example #1.2" time="17.972">
+<system-out><![CDATA[
+Given the user is logged into OrangeHRM and on the dashboard................passed
+When the user navigates to the Admin module.................................passed
+And enters Admin search details from Excel row 2 in "Admin_data"............passed
+And clicks the Search button................................................passed
+Then matching user records should be displayed based on the criteria........passed
+]]></system-out>
+</testcase>
+<testcase classname="OrangeHRM Login Functionality" name="Search for employees in PIM module using Excel data - Example #1.1" time="17.305">
+<system-out><![CDATA[
+Given the user is logged into OrangeHRM and on the dashboard................passed
+When the user navigates to the PIM module...................................passed
+And enters employee search details from Excel row 1 in "PIM_data"...........passed
+And clicks the Search button................................................passed
+Then matching employee records should be displayed based on the criteria....passed
+]]></system-out>
+</testcase>
+<testcase classname="OrangeHRM Login Functionality" name="Search leave records with filters" time="12.23">
+<system-out><![CDATA[
+Given the user is logged into OrangeHRM and on the dashboard................passed
+When the user navigates to the Leave tab....................................passed
+And selects date range, leave status, leave type, employee name, and sub unit.passed
+And clicks the Search button................................................passed
+Then matching leave records should be displayed if available................passed
+]]></system-out>
+</testcase>
+</testsuite>

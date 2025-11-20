@@ -43,7 +43,16 @@
   <artifactId>selenium-java</artifactId>
   <version>4.19.1</version> <!-- or latest stable -->
 </dependency>
-
+  <dependency>
+    <groupId>com.aventstack</groupId>
+    <artifactId>extentreports</artifactId>
+    <version>5.1.1</version>
+</dependency>
+<dependency>
+    <groupId>tech.grasshopper</groupId>
+    <artifactId>extentreports-cucumber7-adapter</artifactId>
+    <version>1.14.0</version> <!-- Check latest version -->
+</dependency>
   <dependency>
     <groupId>org.testng</groupId>
     <artifactId>testng</artifactId>
